@@ -2,6 +2,8 @@
 
 零芽是基于开源项目 [Mika](https://github.com/wangzan101/Mika)（Apache License 2.0）修改的 Android 个人助手独立版本。
 
+**本仓库仅用于更新源与发布页（安装包下载 + 许可声明），不公开源码。**
+
 > 基于 Mika 修改：独立包名 `com.lingmu.mika`、独立签名；改进语音朗读与通话麦克风兼容性；更新源改为本仓库。
 
 ## 下载
